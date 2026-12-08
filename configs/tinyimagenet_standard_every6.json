@@ -1,0 +1,112 @@
+[
+    {
+        "experiment_name": "resnet_110_stage_cost_002_seperate_parameters_64_filter_lr_01_every6",
+        "dataset_name": "tinyimagenet",
+        "nn_type": "PreActResNetCifar110",
+        "nn_options": {
+            "early_exits_shared_parameters": false,
+            "preact_shortcut": true,
+            "relu_in": false,
+            "every_x_exits": 6,
+            "num_classes": 200
+        },
+        "dataset_options": {
+            "train_on_subset": false,
+            "batch_size": 128
+        },
+        "trainer_options": {
+            "min_epochs": 165,
+            "max_epochs": 165,
+            "log_every_n_steps": 10,
+            "gradient_clip_val": 1.0
+        },
+        "learner_options": {
+            "stage_cost_weight": 0.12,
+            "train_trajectory": true,
+            "plot_every_epochs": 55,
+            "weight_decay_output_layers": false,
+            "lr_scheduler_type": "WarmupMultiStepLR",
+            "lr_scheduler_options" : {            },
+            "optimizer_type": "SGD",
+            "optimizer_options": {
+                "lr": 0.1,
+                "weight_decay": 0.0001,
+                "momentum": 0.9
+            }
+        }
+    },
+        {
+        "experiment_name": "resnet_74_stage_cost_002_seperate_parameters_64_filter_lr_01_every6",
+        "dataset_name": "tinyimagenet",
+        "nn_type": "PreActResNetCifar110",
+        "nn_options": {
+            "num_blocks": [12, 12, 12],
+            "early_exits_shared_parameters": false,
+            "preact_shortcut": true,
+            "relu_in": false,
+            "every_x_exits": 6,
+            "num_classes": 200
+        },
+        "dataset_options": {
+            "train_on_subset": false,
+            "batch_size": 128
+        },
+        "trainer_options": {
+            "min_epochs": 165,
+            "max_epochs": 165,
+            "log_every_n_steps": 10,
+            "gradient_clip_val": 1.0
+        },
+        "learner_options": {
+            "stage_cost_weight": 0.12,
+            "train_trajectory": true,
+            "plot_every_epochs": 55,
+            "weight_decay_output_layers": false,
+            "lr_scheduler_type": "WarmupMultiStepLR",
+            "lr_scheduler_options" : {            },
+            "optimizer_type": "SGD",
+            "optimizer_options": {
+                "lr": 0.1,
+                "weight_decay": 0.0001,
+                "momentum": 0.9
+            }
+        }
+    },
+    {
+        "experiment_name": "resnet_38_stage_cost_002_seperate_parameters_64_filter_lr_01_every6",
+        "dataset_name": "tinyimagenet",
+        "nn_type": "PreActResNetCifar110",
+        "nn_options": {
+            "num_blocks": [6, 6, 6],
+            "early_exits_shared_parameters": false,
+            "preact_shortcut": true,
+            "relu_in": false,
+            "every_x_exits": 6,
+            "num_classes": 200
+        },
+        "dataset_options": {
+            "train_on_subset": false,
+            "batch_size": 128
+        },
+        "trainer_options": {
+            "min_epochs": 165,
+            "max_epochs": 165,
+            "log_every_n_steps": 10,
+            "gradient_clip_val": 1.0
+        },
+        "learner_options": {
+            "stage_cost_weight": 0.12,
+            "train_trajectory": true,
+            "plot_every_epochs": 55,
+            "weight_decay_output_layers": false,
+            "lr_scheduler_type": "WarmupMultiStepLR",
+            "lr_scheduler_options" : {            },
+            "optimizer_type": "SGD",
+            "optimizer_options": {
+                "lr": 0.1,
+                "weight_decay": 0.0001,
+                "momentum": 0.9
+            }
+        }
+    }
+]

@@ -1,0 +1,22 @@
+name: resnet_turnpike
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pytorch=2.4.1
+  - torchvision=0.19.1
+  - pytorch-cuda=11.8
+  - numpy=2.0.1
+  - pillow=10.4.0
+  - matplotlib=3.9.2
+  - pip==24.2
+  - pytorch-lightning=2.4.0
+  - lightning=2.4.0
+  - pandas=2.2.3
+  - tensorboard=2.17.1
+  - pip:
+    - casadi
+    - torchmetrics==1.4.2
